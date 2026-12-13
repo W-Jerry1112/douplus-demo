@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg data-results-sha256="055690f1c116855a9f5c4df07803c0bbad85165ea773c676fa8460b555482889" width="600" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 600 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="600" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="600" height="270" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 177.46875,47 L 177.46875,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="168.07625" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">-15</text>
+			<path d="M 239.8125,47 L 239.8125,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="230.42" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">-10</text>
+			<path d="M 302.15625,47 L 302.15625,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="296.37775" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">-5</text>
+			<path d="M 364.5,47 L 364.5,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="360.886" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">0</text>
+			<path d="M 426.84375,47 L 426.84375,218 Z" style="stroke: rgb(13%,45%,41%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="423.22975" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">5</text>
+			<path d="M 489.1875,47 L 489.1875,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="481.9595" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">10</text>
+			<path d="M 551.53125,47 L 551.53125,218 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="544.30325" y="27" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,54) scale(1,-1)">15</text>
+			<text x="12" y="242" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 15px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,484) scale(1,-1)">丙减乙 · 目标达成率差（百分点）</text>
+			<text x="12" y="179" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 15px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,358) scale(1,-1)">首轮保守区间</text>
+			<text x="12" y="155" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,310) scale(1,-1)">[-13.88, 13.55]</text>
+			<rect x="191.46723654200127" y="177" width="341.980031112128" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<circle cx="364.5" cy="179" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="12" y="94" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 15px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,188) scale(1,-1)">跨次分位范围</text>
+			<text x="12" y="70" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,140) scale(1,-1)">[-0.14, 0.14]</text>
+			<rect x="362.7237614419876" y="92" width="3.522623318964463" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<circle cx="364.4846613306097" cy="94" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="409.20375" y="6" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,45%,41%); stroke:none;" transform="translate(0,12) scale(1,-1)">门槛 +5</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,232 @@
+.universal,
+.business {
+  max-width: 1040px;
+  margin: auto;
+  padding: 32px clamp(16px, 4vw, 48px) 52px;
+  color: #202127;
+  line-height: 1.6;
+}
+.universal {
+  display: grid;
+  grid-template-columns: minmax(230px, 0.72fr) minmax(335px, 1fr);
+  gap: clamp(22px, 5vw, 72px);
+  align-items: start;
+}
+.universal h1,
+.business h1 {
+  font-size: clamp(28px, 4vw, 47px);
+  line-height: 1.2;
+  margin: 10px 0 16px;
+  letter-spacing: -0.04em;
+}
+.sop-panel,
+.business-facts article {
+  border: 1px solid #ececf0;
+  border-radius: 14px;
+  background: #fff;
+  padding: 18px;
+}
+.sop-intro {
+  position: sticky;
+  top: 16px;
+}
+.universal h2,
+.business h2 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+.universal h3,
+.business h3 {
+  font-size: 17px;
+  margin: 12px 0 6px;
+}
+.universal p,
+.business p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+#sop-form label {
+  display: block;
+  font-size: 14px;
+  margin: 8px 0;
+}
+#sop-form select,
+#sop-form input {
+  min-height: 40px;
+  width: 100%;
+  padding: 8px 9px;
+  background: white;
+  border: 1px solid #dcdde2;
+  border-radius: 8px;
+  font: inherit;
+  color: #202127;
+}
+.sop-tip {
+  background: #f5f5f7;
+  border-left: 3px solid #575a63;
+  border-radius: 5px;
+  padding: 10px 13px;
+  margin: 12px 0;
+}
+.sop-intro button,
+.business-scenarios button {
+  margin: 4px 5px 5px 0;
+}
+.business-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.business-facts strong,
+.business-facts small {
+  display: block;
+}
+.business-facts strong {
+  font-size: clamp(19px, 2.8vw, 30px);
+  color: #fe2c55;
+}
+.business-table {
+  overflow: auto;
+  max-width: 100%;
+  margin: 10px 0;
+}
+.business-table table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+}
+.business-table th,
+.business-table td {
+  padding: 8px 7px;
+  border-bottom: 1px solid #ececf0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.business-table th:first-child {
+  text-align: left;
+}
+.business-table thead th {
+  background: #f5f5f7;
+}
+@media (max-width: 700px) {
+  .universal {
+    display: block;
+  }
+  .sop-intro {
+    position: static;
+    margin-bottom: 17px;
+  }
+  .sop-intro h1 br {
+    display: none;
+  }
+  .business-facts {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .business-facts article {
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .business-table td,
+  .business-table th {
+    padding: 6px 3px;
+    font-size: 12px;
+  }
+  .business-facts strong {
+    font-size: 19px;
+  }
+  .sop-panel {
+    padding: 13px;
+  }
+  .universal,
+  .business {
+    padding: 17px 12px 36px;
+  }
+  .sop-entry {
+    gap: 3px;
+  }
+}
+/* Four destinations share the same navigation and result frame. */
+.brand-home {display:inline-flex;align-items:center;gap:7px;padding:4px 0;font-size:20px;font-weight:800;color:inherit}
+.path-choice.selected {background:#f5f5f7;color:#fe2c55;font-weight:750}
+.result-tabs,.scene-tabs {display:flex;gap:6px;align-items:center}
+.result-tabs {margin-bottom:24px;border-bottom:1px solid #ececf0}
+.result-tabs button {padding:12px 16px;color:#575a63;border-bottom:3px solid transparent;font-size:14px}
+.result-tabs button.active {border-color:#fe2c55;color:#fe2c55;font-weight:750}
+.scene-tabs {justify-content:center;padding:8px 16px;background:#fafafa;border-bottom:1px solid #ececf0}
+.scene-tabs button {min-height:36px;padding:7px 20px;border-radius:8px;font-size:13px;color:#575a63}
+.scene-tabs button.active {background:#f5f5f7;color:#fe2c55;font-weight:750}
+.result-section {margin:26px 0}
+.result-section-head {display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+.result-section-head h2 {font-size:21px;margin:4px 0}
+.result-section-head small {font-size:12px;color:#575a63}
+.result-benefits,.result-strip {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.result-benefits article {border-left:3px solid #b6b8c0;padding:4px 15px}
+.result-benefits h3 {font-size:16px;margin:0 0 6px}
+.result-benefits p,.result-strip p {font-size:13px;line-height:1.7;color:#575a63;margin:5px 0 0}
+.result-strip article {padding:20px;background:#f5f5f7;border-radius:12px}
+.result-strip span {font-size:13px;color:#575a63}
+.result-strip strong {display:block;font-size:25px;color:#fe2c55;margin-top:5px}
+.result-caption {font-size:12px!important;color:#737680;line-height:1.7;margin:12px 0!important}
+.results-overview .decision-cards {margin-bottom:0}
+.results-overview .decision-card {min-height:0;padding:22px}
+.results-overview .decision-card h2 {font-size:17px;min-height:0}
+.results-overview .decision-card strong {font-size:34px}
+.results-overview .decision-card p {display:block;font-size:13px;line-height:1.6;margin-top:9px}
+.result-business .business-facts article {background:#fff;border-color:#ececf0}
+.result-business .business-facts small {color:#575a63}
+.result-business .business-facts p {font-size:12px}
+.intent-grid {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.intent-card {padding:17px 20px;border-radius:12px;background:#f5f5f7}
+.intent-card span {display:block;font-size:14px}
+.intent-card strong {display:block;font-size:26px;color:#fe2c55;margin:8px 0}
+.intent-card i {font-style:normal;color:#b6b8c0;margin:0 8px}
+.intent-card p {font-size:12px}
+.result-detail {margin:28px 0 0;background:#fff}
+.result-detail > summary {font-size:14px;min-height:48px}
+.result-detail h3 {font-size:16px;margin:25px 0 10px}
+.result-detail p {font-size:13px;line-height:1.8}
+.entry-routes {grid-template-columns:repeat(2,minmax(0,1fr))}
+.entry-choice {min-height:98px}
+.entry-hero {margin:26px 0;gap:34px}
+.entry-hero figure {aspect-ratio:1.7;max-height:290px}
+.entry h1 {font-size:clamp(35px,4.2vw,58px)}
+.entry-top .path-menu {margin-left:auto}
+.result-business,.results-overview {max-width:1120px;padding:28px 36px 48px;margin:auto}
+.result-business .decision-head,.results-overview .decision-head {margin-bottom:24px}
+.result-business .decision-head h1,.results-overview .decision-head h1 {font-size:clamp(27px,3.5vw,42px);margin:7px 0 10px;line-height:1.3}
+.result-business .decision-head p,.results-overview .decision-head p {font-size:14px;line-height:1.7}
+@media(max-width:700px){
+ .entry-routes {grid-template-columns:1fr}
+ .entry-hero figure {height:150px}
+ .entry-choice {min-height:76px}
+ .entry-top {flex-wrap:wrap}
+ .entry-top > span:nth-child(2) {font-size:10px}
+ .entry-top .path-menu {margin-left:0}
+ .entry-copy {padding:4px 0}
+ .entry h1 {font-size:30px}
+ .result-business,.results-overview {padding:18px 16px 30px}
+ .result-tabs {margin-bottom:18px}
+ .result-tabs button {padding:10px 12px}
+ .result-section-head {align-items:flex-start;flex-wrap:wrap}
+ .result-section-head h2 {font-size:19px}
+ .result-benefits,.result-strip {grid-template-columns:1fr}
+ .result-benefits {gap:18px}
+ .result-strip {gap:8px}
+ .result-strip article {padding:14px 16px}
+ .results-overview .decision-cards {gap:8px}
+ .results-overview .decision-card {padding:12px 16px}
+ .results-overview .decision-card h2 {font-size:14px}
+ .results-overview .decision-card strong {font-size:27px}
+ .results-overview .decision-card p {font-size:12px;margin:5px 0}
+ .results-overview .decision-card small {display:none}
+ .intent-grid {grid-template-columns:1fr}
+ .scene-tabs {padding:6px 10px;gap:4px;justify-content:space-around}
+ .scene-tabs button {padding:6px 8px;font-size:12px;min-height:36px}
+ #app[data-route="free"] > .scene-tabs {position:fixed;top:57px;left:0;right:0;z-index:18}
+ #app[data-route="free"] .phone {--rolebar-height:107px}
+ #app[data-route="free"] .mobile-rolebar {height:57px}
+}

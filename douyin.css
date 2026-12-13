@@ -1,0 +1,140 @@
+/* Shared Douyin / DOU+ visual system: feed dark, purchase surfaces light. */
+:root {
+ --paper:#f6f6f8; --print:#161823; --forest:#fe2c55; --wine:#fe2c55;
+ --edge:#ebebef; --accent:#fe2c55; --muted:#747680; --line:#ebebef;
+}
+body {color:var(--print);background:var(--paper)}
+button,input,select {accent-color:var(--accent)}
+button:focus-visible,a:focus-visible,summary:focus-visible {outline-color:#25c4ca}
+h1,h2,h3,.entry h1 {letter-spacing:0}
+.entry {max-width:1140px;padding-inline:36px}
+.entry-top {padding:20px 0;color:#747680;border-color:var(--edge)}
+.pathbar {height:64px;background:#fff;border-color:var(--edge)}
+.path-brand {color:var(--print);letter-spacing:0}
+.path-brand > .ic,.brand-home > .ic {width:30px;height:30px;padding:5px;background:#161823;color:#fff;border-radius:7px;filter:drop-shadow(-1px 1px 0 #25f4ee) drop-shadow(1px -1px 0 #fe2c55)}
+.path-brand > span {border-color:var(--edge);color:#747680}
+.path-menu,.brand-home {color:var(--print)}
+.path-menu > summary {border-color:var(--edge);border-radius:6px;padding:8px 12px}
+.path-menu > div {width:188px;box-shadow:0 8px 28px #16182312}
+.path-choice:hover,.path-choice.selected {color:#fe2c55;background:#fff1f4}
+.entry-hero {gap:40px;margin:32px 0}
+.entry-kicker {color:#fe2c55;font-size:13px;font-weight:650;margin-bottom:14px}
+.entry h1 {font-size:clamp(32px,4vw,52px);line-height:1.24}
+.entry-lead {font-size:14px;line-height:1.8;color:#747680;margin-top:18px}
+.entry-hero figure {border-radius:12px;max-height:280px;box-shadow:0 8px 32px #1618230a}
+.entry-choice {border:1px solid var(--edge);border-radius:10px;color:var(--print);padding:20px;gap:14px;min-height:110px}
+.entry-choice strong {font-size:18px;font-weight:650}
+.entry-choice small {color:#747680;font-size:12px;line-height:1.65}
+.entry-choice .route-ico {background:#fff0f3;color:#fe2c55;border-radius:10px;width:42px;height:42px}
+.entry-choice.featured {background:#fe2c55;border-color:#fe2c55;color:white}
+.entry-choice.featured small {color:#fff}
+.entry-choice.featured .route-ico {color:white;background:#ffffff24}
+.entry-choice:hover {border-color:#fe2c55;box-shadow:0 5px 18px #fe2c550c}
+.entry-foot {color:#747680}
+.primary,.flow-primary,.journey-scroll .primary,.story-primary {background:#fe2c55;border-color:#fe2c55;color:white;border-radius:6px;font-weight:600}
+.btn {border-color:#e5e5eb;background:#fff;color:#161823;border-radius:6px}
+.btn:hover {background:#f5f5f7}
+.scene-tabs {background:#fff;border-color:var(--edge);padding:8px 16px}
+.scene-tabs button {color:#747680;border-radius:6px;font-size:13px}
+.scene-tabs button.active {background:#fff0f3;color:#fe2c55}
+.scene-tabs .scene-home {border-right:1px solid var(--edge);border-radius:0;color:#747680}
+.result-tabs {border-color:#e8e8ed}
+.result-tabs button {color:#747680}
+.result-tabs button.active {color:#fe2c55;border-color:#fe2c55}
+.results-overview .decision-head .eyeline,.result-business .decision-head .eyeline {color:#747680;font-size:12px}
+.results-overview .decision-head h1,.result-business .decision-head h1 {font-size:32px;font-weight:700}
+.results-overview .decision-head p,.result-business .decision-head p {color:#747680}
+.results-overview .decision-card {border:1px solid var(--edge);border-radius:10px;padding:20px;background:#fff}
+.results-overview .decision-card h2 {color:#52545e;font-size:15px;font-weight:500}
+.results-overview .decision-card strong {display:block;margin-top:12px;color:#fe2c55;font-size:36px;letter-spacing:-.02em;font-weight:700}
+.results-overview .decision-card p {color:#747680}
+.result-benefits article {border-left:2px solid #fe2c55}
+.result-benefits p,.result-strip p,.result-caption {color:#747680}
+.result-strip article {border:1px solid var(--edge);background:#fff;border-radius:10px}
+.result-strip strong {color:#fe2c55}
+.result-business .business-facts article {border:1px solid var(--edge);border-radius:10px;padding:20px}
+.result-business .business-facts strong {color:#fe2c55;font-size:28px;letter-spacing:-.02em}
+.result-business .business-facts small,.result-business .business-facts p {color:#747680}
+.result-detail {border-color:var(--edge);border-radius:10px}
+.result-detail > summary {color:#52545e}
+.result-detail a {color:#d91e49}
+.business,.universal {color:var(--print)}
+.intent-card {background:#fff;border:1px solid var(--edge);border-radius:10px}
+.intent-card strong {color:#fe2c55}
+.intent-card i {color:#b8b9c1}
+.business-table thead th,.flow-table thead th {background:#f1f1f4;color:#747680;font-weight:500}
+.business-table td,.business-table th {border-color:var(--edge)}
+.sop-panel {border-color:var(--edge);border-radius:10px}
+.sop-tip {background:#f7f7f9;border-left-color:#fe2c55;color:#52545e}
+.sop-intro h1 {font-size:36px;letter-spacing:0}
+#sop-form select,#sop-form input,#campaign-form select,#campaign-form input {background:#fff;border-color:#e5e5eb;color:#161823;border-radius:6px}
+.journey-app {background:#fff;color:#161823;border-bottom:1px solid var(--edge);padding:16px 18px}
+.journey-app small {color:#747680}
+.journey-device .phone,.journey-device {background:#f7f7f9;color:#161823}
+.journey-scroll {background:#f7f7f9}
+.flow-intro,.flow-summary,.flow-next {background:#fff;border:1px solid var(--edge);color:#52545e;border-radius:8px}
+.film-picks article.chosen,.audience-choice.chosen {border-color:#fe2c55;background:#fff7f8}
+.flow-table,.flow-work,.arm-outcome {color:#161823}
+.ai-card {background:#fff;border-color:#e5e5eb;color:#383a43;border-radius:8px}
+.ai-card summary,.ai-card strong,.ai-head {color:#161823}
+.ai-help > summary {color:#52545e}
+.stage {min-height:calc(100dvh - 126px);background:#f4f4f6}
+.stage .side {border-color:#e5e5eb;border-radius:14px;box-shadow:none}
+.studio-top {gap:30px}
+.brand-light {font-weight:600}
+.story-phases .active {background:#fe2c55;color:white}
+@media(min-width:701px){
+ .stage .device {height:clamp(590px,calc(100dvh - 166px),830px)}
+ .journey-device {height:clamp(555px,calc(100dvh - 174px),820px)}
+}
+@media(max-width:700px){
+ .entry {padding:0 16px 24px}
+ .entry-top {gap:8px;padding:16px 0;flex-wrap:wrap}
+ .entry-top > span:nth-child(2) {display:none}
+ .entry-top .path-menu {margin-left:auto}
+ .entry-top .path-brand {font-size:18px}
+ .entry-hero {margin:22px 0;gap:16px}
+ .entry-copy {padding:0}
+ .entry h1 {font-size:30px}
+ .entry-kicker {font-size:11px;margin-bottom:10px}
+ .entry-lead {margin-top:12px;font-size:13px}
+ .entry-hero figure {height:150px}
+ .entry-choice {min-height:88px;padding:16px}
+ .entry-choice strong {font-size:16px}
+ .entry-choice small {font-size:11px}
+ .pathbar {padding-inline:14px;height:60px}
+ .path-brand {gap:5px}
+ .path-brand > span {font-size:11px;padding-left:8px;margin-left:3px}
+ .brand-home {font-size:18px;gap:5px}
+ .path-menu > summary {font-size:12px;padding:7px 9px}
+ .scene-tabs {padding:6px;gap:2px}
+ .scene-tabs button {font-size:12px;padding:6px 8px}
+ .results-overview .decision-head h1,.result-business .decision-head h1 {font-size:26px}
+ .results-overview .decision-card {padding:12px 16px}
+ .results-overview .decision-card h2 {font-size:13px;margin:0}
+ .results-overview .decision-card strong {font-size:29px;margin-top:5px}
+ .result-business .business-facts article {padding:14px;display:block}
+ .result-business .business-facts strong {font-size:27px}
+ .result-business .business-facts p {margin:3px 0}
+ .sop-intro h1 {font-size:28px}
+ .journey-device .phone {background:#f7f7f9}
+}
+
+/* Keep the mobile scene switch in the phone's flow so it cannot cover feed controls. */
+.phone > .scene-tabs {display:none}
+@media(max-width:700px){
+ #app[data-route="free"] > .scene-tabs {display:none;position:static}
+ #app[data-route="free"] .phone {--rolebar-height:calc(107px + env(safe-area-inset-top))}
+ #app[data-route="free"] .mobile-rolebar {height:calc(57px + env(safe-area-inset-top))}
+ .phone > .scene-tabs {display:flex;flex:none;height:50px;position:relative;z-index:7;background:#15161b;border-color:#ffffff24}
+ .phone > .scene-tabs button {color:#c6c7ce}
+ .phone > .scene-tabs button.active {color:#fe2c55;background:#fff0f3}
+ .phone > .scene-tabs .scene-home {border-color:#ffffff24}
+}
+
+@media(min-width:701px) and (max-width:1080px){
+ .studio-top {gap:12px;padding-inline:16px}
+ .studio-top .head-actions {gap:10px}
+ .studio-top .brand {gap:8px;font-size:17px;min-width:0}
+ .studio-top .brand > span:last-child {max-width:185px;overflow:hidden;text-overflow:ellipsis}
+}

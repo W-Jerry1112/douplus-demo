@@ -1,0 +1,758 @@
+{
+  "version": "standard-validation-1.0",
+  "sourceHash": "d1ad71bf72671c137bd09a497cc40127ef73151eaf29f529530bc02491831f58",
+  "sourceVersion": "universal-sop-1.0",
+  "seeds": [
+    20262207,
+    20262208,
+    20262209,
+    20262210,
+    20262211,
+    20262212,
+    20262213,
+    20262214,
+    20262215,
+    20262216,
+    20262217,
+    20262218,
+    20262219,
+    20262220,
+    20262221,
+    20262222,
+    20262223,
+    20262224,
+    20262225,
+    20262226,
+    20262227,
+    20262228,
+    20262229,
+    20262230,
+    20262231,
+    20262232,
+    20262233,
+    20262234,
+    20262235,
+    20262236,
+    20262237,
+    20262238,
+    20262239,
+    20262240,
+    20262241,
+    20262242,
+    20262243,
+    20262244,
+    20262245,
+    20262246,
+    20262247,
+    20262248,
+    20262249,
+    20262250,
+    20262251,
+    20262252,
+    20262253,
+    20262254,
+    20262255,
+    20262256,
+    20262257,
+    20262258,
+    20262259,
+    20262260,
+    20262261,
+    20262262,
+    20262263,
+    20262264,
+    20262265,
+    20262266,
+    20262267,
+    20262268,
+    20262269,
+    20262270,
+    20262271,
+    20262272,
+    20262273,
+    20262274,
+    20262275,
+    20262276,
+    20262277,
+    20262278,
+    20262279,
+    20262280,
+    20262281,
+    20262282,
+    20262283,
+    20262284,
+    20262285,
+    20262286,
+    20262287,
+    20262288,
+    20262289,
+    20262290,
+    20262291,
+    20262292,
+    20262293,
+    20262294,
+    20262295,
+    20262296,
+    20262297,
+    20262298,
+    20262299,
+    20262300,
+    20262301,
+    20262302,
+    20262303,
+    20262304,
+    20262305,
+    20262306
+  ],
+  "replications": 100,
+  "assertions": 2800,
+  "metrics": {
+    "profitDelta": {
+      "mean": 18887.359200000003,
+      "lo": 11682.08,
+      "hi": 24832.96
+    },
+    "intentDelta": {
+      "mean": 5.2225,
+      "lo": 4.85,
+      "hi": 5.7
+    },
+    "netDelta": {
+      "mean": 85397.5,
+      "lo": 66170,
+      "hi": 102625
+    }
+  },
+  "sensitivity": [
+    {
+      "scale": 0.6,
+      "profit": 25476.12,
+      "delta": 3726.72
+    },
+    {
+      "scale": 1,
+      "profit": 152952.76,
+      "delta": 13273.76
+    },
+    {
+      "scale": 1.4,
+      "profit": 280429.4,
+      "delta": 22820.8
+    }
+  ],
+  "rows": [
+    {
+      "seed": 20262207,
+      "profitDelta": 19209.86,
+      "intentDelta": 5.37,
+      "netDelta": 87020
+    },
+    {
+      "seed": 20262208,
+      "profitDelta": 16996.14,
+      "intentDelta": 5.23,
+      "netDelta": 83115
+    },
+    {
+      "seed": 20262209,
+      "profitDelta": 20492.22,
+      "intentDelta": 5.28,
+      "netDelta": 89000
+    },
+    {
+      "seed": 20262210,
+      "profitDelta": 17805.56,
+      "intentDelta": 5.24,
+      "netDelta": 83085
+    },
+    {
+      "seed": 20262211,
+      "profitDelta": 15289.48,
+      "intentDelta": 4.94,
+      "netDelta": 76985
+    },
+    {
+      "seed": 20262212,
+      "profitDelta": 23895.08,
+      "intentDelta": 5.78,
+      "netDelta": 101360
+    },
+    {
+      "seed": 20262213,
+      "profitDelta": 17918.76,
+      "intentDelta": 5.07,
+      "netDelta": 82730
+    },
+    {
+      "seed": 20262214,
+      "profitDelta": 19622.82,
+      "intentDelta": 5.45,
+      "netDelta": 85645
+    },
+    {
+      "seed": 20262215,
+      "profitDelta": 16427.46,
+      "intentDelta": 5.21,
+      "netDelta": 77735
+    },
+    {
+      "seed": 20262216,
+      "profitDelta": 23067.84,
+      "intentDelta": 5.27,
+      "netDelta": 96095
+    },
+    {
+      "seed": 20262217,
+      "profitDelta": 17935.54,
+      "intentDelta": 5.16,
+      "netDelta": 82275
+    },
+    {
+      "seed": 20262218,
+      "profitDelta": 24832.96,
+      "intentDelta": 5.47,
+      "netDelta": 102625
+    },
+    {
+      "seed": 20262219,
+      "profitDelta": 18251.6,
+      "intentDelta": 5.33,
+      "netDelta": 84605
+    },
+    {
+      "seed": 20262220,
+      "profitDelta": 19343.1,
+      "intentDelta": 5.2,
+      "netDelta": 86350
+    },
+    {
+      "seed": 20262221,
+      "profitDelta": 16897.64,
+      "intentDelta": 4.99,
+      "netDelta": 80615
+    },
+    {
+      "seed": 20262222,
+      "profitDelta": 15278.38,
+      "intentDelta": 4.88,
+      "netDelta": 76520
+    },
+    {
+      "seed": 20262223,
+      "profitDelta": 16717.82,
+      "intentDelta": 4.96,
+      "netDelta": 79335
+    },
+    {
+      "seed": 20262224,
+      "profitDelta": 26576.52,
+      "intentDelta": 5.28,
+      "netDelta": 104780
+    },
+    {
+      "seed": 20262225,
+      "profitDelta": 18488.08,
+      "intentDelta": 5.31,
+      "netDelta": 85925
+    },
+    {
+      "seed": 20262226,
+      "profitDelta": 10119.62,
+      "intentDelta": 5.12,
+      "netDelta": 62610
+    },
+    {
+      "seed": 20262227,
+      "profitDelta": 14445.24,
+      "intentDelta": 5.01,
+      "netDelta": 71695
+    },
+    {
+      "seed": 20262228,
+      "profitDelta": 19393.62,
+      "intentDelta": 5.47,
+      "netDelta": 87235
+    },
+    {
+      "seed": 20262229,
+      "profitDelta": 18416.7,
+      "intentDelta": 4.9,
+      "netDelta": 82265
+    },
+    {
+      "seed": 20262230,
+      "profitDelta": 19406.58,
+      "intentDelta": 5.05,
+      "netDelta": 87170
+    },
+    {
+      "seed": 20262231,
+      "profitDelta": 21837.34,
+      "intentDelta": 5.51,
+      "netDelta": 95910
+    },
+    {
+      "seed": 20262232,
+      "profitDelta": 16818.48,
+      "intentDelta": 5.04,
+      "netDelta": 78800
+    },
+    {
+      "seed": 20262233,
+      "profitDelta": 19665.52,
+      "intentDelta": 5.79,
+      "netDelta": 87825
+    },
+    {
+      "seed": 20262234,
+      "profitDelta": 18159.92,
+      "intentDelta": 5.01,
+      "netDelta": 83385
+    },
+    {
+      "seed": 20262235,
+      "profitDelta": 20871.7,
+      "intentDelta": 5.2,
+      "netDelta": 90180
+    },
+    {
+      "seed": 20262236,
+      "profitDelta": 20532.64,
+      "intentDelta": 5.09,
+      "netDelta": 88745
+    },
+    {
+      "seed": 20262237,
+      "profitDelta": 17078.16,
+      "intentDelta": 5.37,
+      "netDelta": 79225
+    },
+    {
+      "seed": 20262238,
+      "profitDelta": 23387.9,
+      "intentDelta": 5.15,
+      "netDelta": 97170
+    },
+    {
+      "seed": 20262239,
+      "profitDelta": 18598.76,
+      "intentDelta": 5.58,
+      "netDelta": 87055
+    },
+    {
+      "seed": 20262240,
+      "profitDelta": 17070.94,
+      "intentDelta": 5.19,
+      "netDelta": 80300
+    },
+    {
+      "seed": 20262241,
+      "profitDelta": 15896.46,
+      "intentDelta": 4.86,
+      "netDelta": 76440
+    },
+    {
+      "seed": 20262242,
+      "profitDelta": 19804.2,
+      "intentDelta": 5.67,
+      "netDelta": 88680
+    },
+    {
+      "seed": 20262243,
+      "profitDelta": 21930.96,
+      "intentDelta": 5.82,
+      "netDelta": 94740
+    },
+    {
+      "seed": 20262244,
+      "profitDelta": 22974.82,
+      "intentDelta": 5.04,
+      "netDelta": 97220
+    },
+    {
+      "seed": 20262245,
+      "profitDelta": 11858.06,
+      "intentDelta": 5.06,
+      "netDelta": 67465
+    },
+    {
+      "seed": 20262246,
+      "profitDelta": 15140.66,
+      "intentDelta": 5.01,
+      "netDelta": 76635
+    },
+    {
+      "seed": 20262247,
+      "profitDelta": 21927.9,
+      "intentDelta": 5.49,
+      "netDelta": 93285
+    },
+    {
+      "seed": 20262248,
+      "profitDelta": 16816.64,
+      "intentDelta": 5.31,
+      "netDelta": 80100
+    },
+    {
+      "seed": 20262249,
+      "profitDelta": 19292.62,
+      "intentDelta": 4.85,
+      "netDelta": 84950
+    },
+    {
+      "seed": 20262250,
+      "profitDelta": 18860.44,
+      "intentDelta": 5.25,
+      "netDelta": 85180
+    },
+    {
+      "seed": 20262251,
+      "profitDelta": 22063.4,
+      "intentDelta": 5.36,
+      "netDelta": 95265
+    },
+    {
+      "seed": 20262252,
+      "profitDelta": 16210.2,
+      "intentDelta": 5.12,
+      "netDelta": 77555
+    },
+    {
+      "seed": 20262253,
+      "profitDelta": 20666.26,
+      "intentDelta": 5.16,
+      "netDelta": 89655
+    },
+    {
+      "seed": 20262254,
+      "profitDelta": 22175.26,
+      "intentDelta": 5.19,
+      "netDelta": 94050
+    },
+    {
+      "seed": 20262255,
+      "profitDelta": 23899.88,
+      "intentDelta": 5.41,
+      "netDelta": 98415
+    },
+    {
+      "seed": 20262256,
+      "profitDelta": 15318.04,
+      "intentDelta": 4.82,
+      "netDelta": 73675
+    },
+    {
+      "seed": 20262257,
+      "profitDelta": 26060.06,
+      "intentDelta": 5.47,
+      "netDelta": 108295
+    },
+    {
+      "seed": 20262258,
+      "profitDelta": 19145.6,
+      "intentDelta": 5.07,
+      "netDelta": 87175
+    },
+    {
+      "seed": 20262259,
+      "profitDelta": 17757.52,
+      "intentDelta": 5.2,
+      "netDelta": 81130
+    },
+    {
+      "seed": 20262260,
+      "profitDelta": 21633.98,
+      "intentDelta": 5.1,
+      "netDelta": 91640
+    },
+    {
+      "seed": 20262261,
+      "profitDelta": 15358.58,
+      "intentDelta": 5.16,
+      "netDelta": 76010
+    },
+    {
+      "seed": 20262262,
+      "profitDelta": 14898.32,
+      "intentDelta": 5.48,
+      "netDelta": 75305
+    },
+    {
+      "seed": 20262263,
+      "profitDelta": 17096.2,
+      "intentDelta": 5.55,
+      "netDelta": 80965
+    },
+    {
+      "seed": 20262264,
+      "profitDelta": 21733.32,
+      "intentDelta": 5.37,
+      "netDelta": 94590
+    },
+    {
+      "seed": 20262265,
+      "profitDelta": 11682.08,
+      "intentDelta": 5.06,
+      "netDelta": 66170
+    },
+    {
+      "seed": 20262266,
+      "profitDelta": 18821.44,
+      "intentDelta": 5.49,
+      "netDelta": 84245
+    },
+    {
+      "seed": 20262267,
+      "profitDelta": 13808.18,
+      "intentDelta": 4.91,
+      "netDelta": 71225
+    },
+    {
+      "seed": 20262268,
+      "profitDelta": 18453.5,
+      "intentDelta": 5.26,
+      "netDelta": 84270
+    },
+    {
+      "seed": 20262269,
+      "profitDelta": 23091.94,
+      "intentDelta": 5.67,
+      "netDelta": 96630
+    },
+    {
+      "seed": 20262270,
+      "profitDelta": 21322.04,
+      "intentDelta": 5.34,
+      "netDelta": 92755
+    },
+    {
+      "seed": 20262271,
+      "profitDelta": 19346.9,
+      "intentDelta": 5.27,
+      "netDelta": 87185
+    },
+    {
+      "seed": 20262272,
+      "profitDelta": 16835.02,
+      "intentDelta": 5.2,
+      "netDelta": 81920
+    },
+    {
+      "seed": 20262273,
+      "profitDelta": 24468.56,
+      "intentDelta": 5,
+      "netDelta": 99485
+    },
+    {
+      "seed": 20262274,
+      "profitDelta": 17187.6,
+      "intentDelta": 4.98,
+      "netDelta": 80470
+    },
+    {
+      "seed": 20262275,
+      "profitDelta": 19260.1,
+      "intentDelta": 5.07,
+      "netDelta": 86165
+    },
+    {
+      "seed": 20262276,
+      "profitDelta": 16070.38,
+      "intentDelta": 5.24,
+      "netDelta": 76455
+    },
+    {
+      "seed": 20262277,
+      "profitDelta": 25547.82,
+      "intentDelta": 5.49,
+      "netDelta": 104150
+    },
+    {
+      "seed": 20262278,
+      "profitDelta": 18796.3,
+      "intentDelta": 5.32,
+      "netDelta": 86595
+    },
+    {
+      "seed": 20262279,
+      "profitDelta": 17717.82,
+      "intentDelta": 5.21,
+      "netDelta": 82125
+    },
+    {
+      "seed": 20262280,
+      "profitDelta": 22121.28,
+      "intentDelta": 5.26,
+      "netDelta": 94700
+    },
+    {
+      "seed": 20262281,
+      "profitDelta": 21307.62,
+      "intentDelta": 5.04,
+      "netDelta": 89870
+    },
+    {
+      "seed": 20262282,
+      "profitDelta": 17877.28,
+      "intentDelta": 5.17,
+      "netDelta": 83620
+    },
+    {
+      "seed": 20262283,
+      "profitDelta": 19266.38,
+      "intentDelta": 5.33,
+      "netDelta": 86480
+    },
+    {
+      "seed": 20262284,
+      "profitDelta": 21226.6,
+      "intentDelta": 5.24,
+      "netDelta": 90875
+    },
+    {
+      "seed": 20262285,
+      "profitDelta": 22177.08,
+      "intentDelta": 5.16,
+      "netDelta": 92030
+    },
+    {
+      "seed": 20262286,
+      "profitDelta": 18692.56,
+      "intentDelta": 5.15,
+      "netDelta": 83345
+    },
+    {
+      "seed": 20262287,
+      "profitDelta": 15868.74,
+      "intentDelta": 5.26,
+      "netDelta": 77890
+    },
+    {
+      "seed": 20262288,
+      "profitDelta": 15915.78,
+      "intentDelta": 5.26,
+      "netDelta": 76975
+    },
+    {
+      "seed": 20262289,
+      "profitDelta": 16305.58,
+      "intentDelta": 4.98,
+      "netDelta": 77875
+    },
+    {
+      "seed": 20262290,
+      "profitDelta": 15623.78,
+      "intentDelta": 5.12,
+      "netDelta": 76265
+    },
+    {
+      "seed": 20262291,
+      "profitDelta": 17513.86,
+      "intentDelta": 5.04,
+      "netDelta": 80235
+    },
+    {
+      "seed": 20262292,
+      "profitDelta": 20514.42,
+      "intentDelta": 5.37,
+      "netDelta": 89660
+    },
+    {
+      "seed": 20262293,
+      "profitDelta": 18010.6,
+      "intentDelta": 5.23,
+      "netDelta": 81205
+    },
+    {
+      "seed": 20262294,
+      "profitDelta": 17099.74,
+      "intentDelta": 5.15,
+      "netDelta": 80055
+    },
+    {
+      "seed": 20262295,
+      "profitDelta": 22812.78,
+      "intentDelta": 5.13,
+      "netDelta": 96820
+    },
+    {
+      "seed": 20262296,
+      "profitDelta": 21412.48,
+      "intentDelta": 5.25,
+      "netDelta": 90830
+    },
+    {
+      "seed": 20262297,
+      "profitDelta": 17542.32,
+      "intentDelta": 5.11,
+      "netDelta": 81670
+    },
+    {
+      "seed": 20262298,
+      "profitDelta": 13856.84,
+      "intentDelta": 4.95,
+      "netDelta": 70370
+    },
+    {
+      "seed": 20262299,
+      "profitDelta": 22963.96,
+      "intentDelta": 5.7,
+      "netDelta": 97310
+    },
+    {
+      "seed": 20262300,
+      "profitDelta": 17568.42,
+      "intentDelta": 5.37,
+      "netDelta": 82350
+    },
+    {
+      "seed": 20262301,
+      "profitDelta": 13580.82,
+      "intentDelta": 4.64,
+      "netDelta": 69410
+    },
+    {
+      "seed": 20262302,
+      "profitDelta": 23530.64,
+      "intentDelta": 5,
+      "netDelta": 97275
+    },
+    {
+      "seed": 20262303,
+      "profitDelta": 10333.18,
+      "intentDelta": 5.38,
+      "netDelta": 62095
+    },
+    {
+      "seed": 20262304,
+      "profitDelta": 22539.8,
+      "intentDelta": 5.36,
+      "netDelta": 95345
+    },
+    {
+      "seed": 20262305,
+      "profitDelta": 21991.56,
+      "intentDelta": 4.98,
+      "netDelta": 94950
+    },
+    {
+      "seed": 20262306,
+      "profitDelta": 19302.78,
+      "intentDelta": 5.39,
+      "netDelta": 86610
+    }
+  ],
+  "sources": [
+    {
+      "title": "DOU+ 产品结构依据",
+      "url": "https://doujia.douyin.com/",
+      "scope": "视频目标、预算、时长、定向和订单效果"
+    },
+    {
+      "title": "NIST 模拟不确定性方法",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=925674",
+      "scope": "独立重复与抽样不确定性"
+    }
+  ],
+  "assumptions": "六类群体占比、意愿、复投、平均客单价、AI 响应及平台成本为设计假设；公开来源只支持产品结构。复验前冻结种子区间和参数，不依据利润挑选运行。"
+}

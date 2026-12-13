@@ -1,0 +1,415 @@
+{
+  "version": "studio-1.0.0",
+  "seed": 20261206,
+  "rules": {
+    "display": 4,
+    "watch": 25,
+    "rUnits": 400,
+    "cLot": 800,
+    "familyLots": 2,
+    "rDays": 7,
+    "cDays": 30,
+    "qualDays": 30,
+    "matureDay": 10,
+    "fulfillDays": 2,
+    "watchFloor": 0.35,
+    "negCeil": 0.01,
+    "minSample": 300,
+    "reference": [
+      0.06,
+      0.03,
+      0.02,
+      0.02
+    ],
+    "weights": [
+      0.15,
+      0.4,
+      0.25,
+      0.2
+    ],
+    "equal": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "referenceUpper": 0.035,
+    "lifeReference": [0.045, 0.025, 0.018, 0.012],
+    "lifeUpper": 0.030,
+    "effectFloor": 0.005,
+    "directionFloor": 0.02,
+    "directionWin": 0.05,
+    "lotReserve": 1120,
+    "primarySlots": 400,
+    "backupSlots": 400,
+    "slotCost": 0.012,
+    "execution": 0.8,
+    "publicReview": 1.2,
+    "incident": 1.12,
+    "ecoCap": 0.4,
+    "crossFraction": 0.5
+  },
+  "demo": {
+    "seed": 20261206,
+    "scenarioVersion": "radio-01",
+    "natural": 900,
+    "naturalWatch": 300,
+    "referenceExperiment": {
+      "arms": [
+        {
+          "name": "维修方向",
+          "n": 2000,
+          "y": 600
+        },
+        {
+          "name": "正常分发",
+          "n": 2000,
+          "y": 460
+        }
+      ],
+      "excludeOwn": true,
+      "windowDays": 30
+    },
+    "direction": [
+      {
+        "name": "旧物修复",
+        "n": 400,
+        "d": 200,
+        "v": 110,
+        "y": 120
+      },
+      {
+        "name": "家庭记忆",
+        "n": 400,
+        "d": 200,
+        "v": 90,
+        "y": 104
+      },
+      {
+        "name": "正常分发 H",
+        "n": 400,
+        "d": 0,
+        "v": 0,
+        "y": 92
+      }
+    ],
+    "variant": {
+      "assigned": [
+        420,
+        420
+      ],
+      "rendered": [
+        400,
+        400
+      ],
+      "cover": [
+        101,
+        110
+      ],
+      "opening": [
+        114,
+        122
+      ],
+      "title": [
+        99,
+        105
+      ]
+    },
+    "cashCase": {
+      "cap": 2000,
+      "exposures": 200,
+      "pass": 64,
+      "repeat": 2,
+      "invalid": 4,
+      "late": 2
+    },
+    "creditCase": {
+      "cap": 800,
+      "exposures": 90,
+      "pass": 24,
+      "repeat": 0,
+      "invalid": 0,
+      "late": 2
+    },
+    "works": [
+      {
+        "id": "radio",
+        "author": "小宁",
+        "handle": "小宁的修理铺",
+        "title": "把外公的旧收音机修好了",
+        "caption": "三十年后，再听一次它的声音。",
+        "tags": [
+          "旧物修复",
+          "修理日记"
+        ],
+        "media": "radio",
+        "genre": "维修教程",
+        "label": "小宁 · 修旧收音机",
+        "desc": "从首探到额度纠错",
+        "directions": [
+          "旧物修复",
+          "家庭记忆"
+        ],
+        "timestamps": [
+          "00:05–00:12",
+          "00:20–00:27"
+        ],
+        "basic": {
+          "assigned": 1100,
+          "n": 1000,
+          "hist": [
+            810,
+            80,
+            40,
+            20,
+            20,
+            0,
+            0,
+            0,
+            10,
+            0,
+            10,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          "view": 450,
+          "neg": 4
+        },
+        "social": [
+          1280,
+          326,
+          85,
+          42
+        ]
+      },
+      {
+        "id": "life",
+        "author": "阿禾",
+        "handle": "阿禾的餐桌",
+        "title": "给晚归的人留一碗馄饨",
+        "caption": "在平常的日子里，好好吃饭。",
+        "tags": [
+          "普通生活",
+          "家的味道"
+        ],
+        "media": "life",
+        "genre": "普通生活",
+        "label": "阿禾 · 一顿家常饭",
+        "desc": "免费补样与证据不足",
+        "directions": [
+          "家常饮食",
+          "日常记录"
+        ],
+        "timestamps": [
+          "00:02–00:09",
+          "00:16–00:24"
+        ],
+        "basic": {
+          "assigned": 75,
+          "n": 60,
+          "rates": [
+            0.08,
+            0.04,
+            0.02,
+            0.02
+          ],
+          "view": 25,
+          "neg": 1
+        },
+        "supp": {
+          "assigned": 300,
+          "n": 240,
+          "rates": [
+            0.08,
+            0.04,
+            0.02,
+            0.02
+          ],
+          "view": 99,
+          "neg": 0
+        },
+        "social": [
+          246,
+          51,
+          19,
+          8
+        ]
+      },
+      {
+        "id": "risk",
+        "author": "小唐",
+        "handle": "小唐手作间",
+        "title": "手里的一团泥，慢慢变成器物",
+        "caption": "给今天的手作留个记录。",
+        "tags": [
+          "陶艺手作",
+          "工作室日常"
+        ],
+        "media": "pottery",
+        "genre": "兴趣内容",
+        "label": "小唐 · 手作日记",
+        "desc": "待核、误冻与独立复核",
+        "directions": [
+          "陶艺工艺",
+          "手作日常"
+        ],
+        "timestamps": [
+          "00:04–00:10",
+          "00:15–00:23"
+        ],
+        "basic": {
+          "assigned": 1100,
+          "n": 1000,
+          "rates": [
+            0.15,
+            0.11,
+            0.08,
+            0.065
+          ],
+          "view": 485,
+          "neg": 2
+        },
+        "social": [
+          876,
+          138,
+          65,
+          39
+        ]
+      },
+      {
+        "id": "cross",
+        "author": "阿芸",
+        "handle": "阿芸的旧物研究所",
+        "title": "拆开老机器，看见另一个年代",
+        "caption": "把每一处接线画下来，再装回去。",
+        "tags": [
+          "旧物档案",
+          "拆机记录"
+        ],
+        "media": "repair",
+        "genre": "维修教程",
+        "label": "阿芸 · 两部独立原作",
+        "desc": "半额跨作与混付",
+        "directions": [
+          "维修步骤",
+          "旧物收藏"
+        ],
+        "timestamps": [
+          "00:04–00:12",
+          "00:17–00:26"
+        ],
+        "basic": {
+          "assigned": 1100,
+          "n": 1000,
+          "rates": [
+            0.13,
+            0.09,
+            0.05,
+            0.04
+          ],
+          "view": 475,
+          "neg": 2
+        },
+        "social": [
+          564,
+          186,
+          47,
+          28
+        ]
+      }
+    ]
+  },
+  "trial": {
+    "days": 45,
+    "subjectsPerArm": 640,
+    "authorsPerSubject": 2,
+    "reps": 120,
+    "regions": [
+      "东区",
+      "中区",
+      "西区"
+    ],
+    "genres": [
+      "维修教程",
+      "普通生活",
+      "兴趣内容"
+    ],
+    "history": [
+      "未付",
+      "偶付",
+      "常付"
+    ],
+    "primaryPP": 5,
+    "noninferiorViewers": -3,
+    "experiencePP": 0.2,
+    "alpha": 0.05,
+    "capacityPerArm": 80000,
+    "perSubjectBudgetLots": 1,
+    "slotsPerLot": 800,
+    "lowBase": [
+      0.34,
+      0.44,
+      0.56
+    ],
+    "reviewMaxDays": 3,
+    "guardGoalPower": 0.8,
+    "base": {
+      "cost": 0.012,
+      "utility": 1,
+      "matchAccuracy": 0.65,
+      "substitution": 0.6,
+      "fraud": 0.055,
+      "detect": 0.72,
+      "falseHold": 0.03,
+      "unusedCost": 0.0011,
+      "supply": 1,
+      "mixTake": 0.32
+    },
+    "scenarios": {
+      "base": {
+        "name": "基准"
+      },
+      "low": {
+        "name": "低成本／宽库存",
+        "cost": 0.008,
+        "supply": 1.25
+      },
+      "high": {
+        "name": "高成本／紧库存",
+        "cost": 0.022,
+        "supply": 0.7
+      },
+      "null": {
+        "name": "零增益世界",
+        "utility": 0
+      },
+      "negative": {
+        "name": "匹配反向／扰民",
+        "utility": -0.65,
+        "matchAccuracy": 0.3
+      },
+      "fraud": {
+        "name": "高套利压力",
+        "fraud": 0.32,
+        "detect": 0.36,
+        "falseHold": 0.12,
+        "mixTake": 0.65
+      },
+      "peak": {
+        "name": "峰时供给骤降",
+        "supply": 0.28,
+        "cost": 0.035,
+        "unusedCost": 0.003
+      }
+    },
+    "riskBudget": {
+      "signedLots": 200,
+      "riskRate": 0.1,
+      "publicReservePerLot": 1.2,
+      "lossCap": 3000
+    }
+  }
+}

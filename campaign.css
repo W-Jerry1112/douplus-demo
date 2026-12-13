@@ -1,0 +1,422 @@
+body:has(.journey) {
+  background: var(--paper);
+  color: var(--print);
+}
+.entry-hero figure img {
+  object-position: 50% 52%;
+}
+.entry-routes + .entry-compare {
+  margin-top: 38px;
+}
+.compare-grid article p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #575a63;
+  margin-top: 8px;
+}
+.journey {
+  max-width: 1020px;
+  margin: auto;
+  padding: 28px clamp(18px, 3.8vw, 55px) 36px;
+  display: grid;
+  grid-template-columns: minmax(360px, 408px) minmax(295px, 1fr);
+  gap: clamp(32px, 6vw, 86px);
+  align-items: start;
+}
+.journey-device {
+  width: 100%;
+  height: clamp(555px, calc(100dvh - 112px), 820px);
+  aspect-ratio: auto;
+}
+.journey-device .phone {
+  color: #202127;
+  background: #fafafa;
+}
+.journey-app {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #202127;
+  color: #fff;
+  padding: 19px 20px 13px;
+  font-weight: 700;
+  flex: none;
+}
+.journey-app small {
+  font-size: 11px;
+  font-weight: 500;
+  color: #ececf0;
+}
+.journey-scroll {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 19px 17px 30px;
+  scrollbar-width: thin;
+}
+.journey-scroll > h2,
+.flow-page > h2 {
+  font-size: 23px;
+  line-height: 1.28;
+  margin: 4px 0 16px;
+  letter-spacing: -0.04em;
+}
+.journey-guide {
+  padding-top: 25px;
+  min-width: 0;
+  line-height: 1.65;
+}
+.journey-count,
+.flow-mode,
+.desk-modes > small,
+.flow-next > small {
+  font-size: 12px;
+  font-weight: 700;
+  color: #575a63;
+  letter-spacing: 0.04em;
+}
+.journey-guide h1 {
+  font-size: clamp(29px, 3vw, 43px);
+  line-height: 1.2;
+  margin: 14px 0 12px;
+}
+.journey-guide > p {
+  margin-bottom: 12px;
+}
+.journey-guide details {
+  border-top: 1px solid #dcdde2;
+  padding: 12px 0;
+}
+.journey-guide summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+}
+.journey-guide details p,
+.journey-change {
+  font-size: 14px;
+  color: #575a63;
+  line-height: 1.65;
+}
+.journey-change {
+  background: #f5f5f7;
+  border-radius: 8px;
+  padding: 9px 13px;
+}
+.journey-nav {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 17px 0;
+}
+.journey-nav button {
+  margin: 0;
+}
+.flow-page,
+.journey-scroll {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.flow-page p,
+.journey-scroll p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+.flow-page h3,
+.journey-scroll h3 {
+  font-size: 17px;
+  margin: 16px 0 8px;
+}
+.flow-hint,
+.flow-mode,
+.flow-order-id {
+  font-size: 12px !important;
+  color: #575a63;
+}
+.flow-intro,
+.flow-summary,
+.flow-next {
+  background: #f5f5f7;
+  color: #383a43;
+  padding: 11px 13px;
+  border-radius: 11px;
+  margin-bottom: 10px;
+}
+.flow-primary,
+.journey-scroll .primary {
+  background: #fe2c55;
+  color: white;
+  min-height: 41px;
+}
+.flow-button {
+  font-size: 13px;
+  min-height: 36px;
+  margin: 4px 5px 4px 0;
+  white-space: normal;
+}
+.flow-work {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 8px 0 18px;
+}
+.flow-work img {
+  width: 59px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.flow-work b,
+.flow-work small,
+.flow-work span {
+  display: block;
+}
+.flow-work small,
+.flow-work span {
+  font-size: 12px;
+  color: #575a63;
+}
+.flow-work b {
+  font-size: 16px;
+  margin: 3px 0;
+}
+.film-picks,
+.flow-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.film-picks article,
+.audience-choice,
+.arm-outcome {
+  min-width: 0;
+  border: 1px solid #dcdde2;
+  border-radius: 11px;
+  background: #fff;
+  padding: 8px;
+}
+.film-picks article.chosen,
+.audience-choice.chosen {
+  border: 2px solid #fe2c55;
+  padding: 7px;
+  background: #fafafa;
+}
+.film-picks video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2/2.3;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #202127;
+}
+.film-picks b,
+.film-picks small,
+.audience-choice b,
+.audience-choice small {
+  display: block;
+  margin-top: 6px;
+}
+.film-picks b,
+.audience-choice b {
+  font-size: 15px;
+}
+.film-picks small,
+.audience-choice small {
+  font-size: 12px;
+  color: #383a43;
+}
+.film-picks .flow-button {
+  width: 100%;
+  margin: 8px 0 0;
+}
+.flow-table {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 8px 0;
+}
+.flow-table table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 12px;
+  color: #202127;
+}
+.flow-table th,
+.flow-table td {
+  padding: 7px 4px;
+  border-bottom: 1px solid #ececf0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.flow-table th:first-child {
+  text-align: left;
+}
+.flow-table thead th {
+  background: #f5f5f7;
+}
+.audience-choice {
+  text-align: left;
+  width: 100%;
+  margin-bottom: 7px;
+  min-height: 60px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+.audience-choice.chosen {
+  padding: 9px 11px;
+}
+.audience-choice b,
+.audience-choice small {
+  margin: 0;
+}
+.flow-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 12px 0;
+}
+.flow-kpis > div {
+  background: #f5f5f7;
+  padding: 8px;
+  border-radius: 7px;
+}
+.flow-kpis small,
+.flow-kpis strong {
+  display: block;
+}
+.flow-kpis strong {
+  font-variant-numeric: tabular-nums;
+  font-size: 17px;
+}
+.flow-kpis small {
+  font-size: 11px;
+  color: #575a63;
+}
+.arm-outcome {
+  margin: 8px 0;
+  padding: 10px 12px;
+}
+.arm-outcome p {
+  margin: 3px 0;
+}
+.arm-outcome strong {
+  color: #fe2c55;
+  font-size: 14px;
+}
+#campaign-form label {
+  display: block;
+  color: #383a43;
+  font-size: 14px;
+  margin: 8px 0;
+}
+#campaign-form input,
+#campaign-form select {
+  display: block;
+  width: 100%;
+  padding: 9px 7px;
+  margin-top: 5px;
+  background: #fff;
+  border: 1px solid #dcdde2;
+  border-radius: 7px;
+  color: #202127;
+  font: inherit;
+  min-width: 0;
+}
+.flow-fields label {
+  min-width: 0;
+}
+.flow-page .fold,
+.journey-scroll .fold {
+  margin: 9px 0;
+}
+.flow-page .ai-card,
+.journey-scroll .ai-card {
+  margin: 10px 0;
+}
+.desk-modes {
+  margin-bottom: 13px;
+}
+.desk-modes .seg {
+  margin-top: 4px;
+}
+@media (min-width: 701px) {
+  .stage .device {
+    width: clamp(355px, 30vw, 408px);
+    aspect-ratio: auto;
+  }
+  .stage {
+    grid-template-columns: minmax(156px, 230px) auto minmax(155px, 247px);
+    gap: clamp(10px, 2.8vw, 53px);
+  }
+}
+@media (min-width: 701px) and (max-width: 850px) {
+  .stage {
+    grid-template-columns: minmax(123px, 175px) auto minmax(120px, 165px);
+    gap: 8px;
+    padding-inline: 8px;
+  }
+  .stage .side {
+    padding: 12px 8px;
+  }
+  .journey {
+    gap: 22px;
+    grid-template-columns: minmax(348px, 375px) 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .journey {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 0 24px;
+  }
+  .journey-device,
+  .journey-device .phone {
+    background: #fafafa;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border-radius: 0;
+  }
+  .journey-scroll {
+    overflow: visible;
+    padding: 14px 15px 20px;
+  }
+  .journey-app {
+    padding: 9px 15px;
+  }
+  .journey-guide {
+    padding: 4px 16px;
+    width: 100%;
+  }
+  .journey-guide h1 {
+    font-size: 24px;
+  }
+  .journey-guide > p {
+    font-size: 14px;
+  }
+  .journey .journey-app small {
+    font-size: 11px;
+  }
+  .entry-routes + .entry-compare {
+    margin-top: 23px;
+  }
+}
+.flow-primary,
+.journey-scroll .primary {
+  border-color: #fe2c55;
+}
+.mobile-step {
+  display: none;
+}
+@media (max-width: 700px) {
+  .mobile-step {
+    display: block;
+    color: #575a63;
+    font-size: 12px;
+  }
+  .mobile-guide {
+    margin: -5px 0 12px !important;
+    font-size: 13px !important;
+  }
+}

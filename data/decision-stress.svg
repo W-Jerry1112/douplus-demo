@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg data-results-sha256="055690f1c116855a9f5c4df07803c0bbad85165ea773c676fa8460b555482889" width="600" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 600 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="600" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="600" height="270" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="241" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,482) scale(1,-1)">情景</text>
+			<text x="192" y="241" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,482) scale(1,-1)">有效观众差 / 人</text>
+			<text x="389" y="241" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,482) scale(1,-1)">净贡献差 / 元</text>
+			<text x="12" y="208" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,416) scale(1,-1)">基准</text>
+			<path d="M 268,204 L 268,219 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="268" y="207" width="64.91147167968751" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<text x="337.882" y="208" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,416) scale(1,-1)">+66.92</text>
+			<rect x="453.14403325390623" y="207" width="59.85596674609377" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="555.373" y="208" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,416) scale(1,-1)">-9.98</text>
+			<text x="12" y="178" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,356) scale(1,-1)">低成本／宽库存</text>
+			<path d="M 268,174 L 268,189 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="268" y="177" width="64.96139257812501" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<text x="337.882" y="178" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,356) scale(1,-1)">+66.97</text>
+			<rect x="469.58490578515625" y="177" width="43.41509421484375" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="555.373" y="178" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,356) scale(1,-1)">-7.24</text>
+			<text x="12" y="148" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,296) scale(1,-1)">高成本／紧库存</text>
+			<path d="M 268,144 L 268,159 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="268" y="147" width="56.216792057291684" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<text x="337.882" y="148" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,296) scale(1,-1)">+57.96</text>
+			<rect x="425.25563970703126" y="147" width="87.74436029296874" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="548.145" y="148" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,296) scale(1,-1)">-14.62</text>
+			<text x="12" y="118" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,236) scale(1,-1)">零增益世界</text>
+			<path d="M 268,114 L 268,129 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="267.96759088541666" y="117" width="0.8000000000000114" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="348.373" y="118" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,236) scale(1,-1)">-0.03</text>
+			<rect x="453.3315270195312" y="117" width="59.66847298046878" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="555.373" y="118" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,236) scale(1,-1)">-9.94</text>
+			<text x="12" y="88" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,176) scale(1,-1)">匹配反向／扰民</text>
+			<path d="M 268,84 L 268,99 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="226.160451953125" y="87" width="41.839548046874995" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="341.145" y="88" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,176) scale(1,-1)">-43.13</text>
+			<rect x="453.14403325390623" y="87" width="59.85596674609377" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="555.373" y="88" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,176) scale(1,-1)">-9.98</text>
+			<text x="12" y="58" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,116) scale(1,-1)">高套利压力</text>
+			<path d="M 268,54 L 268,69 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="268" y="57" width="64.90917298177084" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<text x="337.882" y="58" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,116) scale(1,-1)">+66.92</text>
+			<rect x="452.68836284765626" y="57" width="60.311637152343735" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="548.145" y="58" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,116) scale(1,-1)">-10.05</text>
+			<text x="12" y="28" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,56) scale(1,-1)">峰时供给骤降</text>
+			<path d="M 268,24 L 268,39 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="268" y="27" width="22.492853841145802" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<text x="337.882" y="28" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,56) scale(1,-1)">+23.19</text>
+			<rect x="458.7223815078124" y="27" width="54.27761849218763" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<text x="555.373" y="28" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,56) scale(1,-1)">-9.05</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="840" height="385" preserveAspectRatio="xMinYMin meet" viewBox="0 0 840 385" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="840" height="385"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-385)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="840" height="385" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="22" y="352" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 20px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,704) scale(1,-1)">生态成本和商业净贡献分开验收</text>
+			<text x="22" y="326" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,652) scale(1,-1)">每项以纯 C 对现状比较。无正增量的情景不计算每位新增观众成本。</text>
+			<text x="205" y="298" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(9%,48%,46%); stroke:none;" transform="translate(0,596) scale(1,-1)">元 / 新增有效观众</text>
+			<text x="535" y="298" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(76%,21%,34%); stroke:none;" transform="translate(0,596) scale(1,-1)">元 / 入组作者 · 净贡献变化</text>
+			<text x="22" y="268" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,536) scale(1,-1)">基准</text>
+			<rect x="205" y="266" width="53.32810747711426" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,48%,46%); fill-rule: evenodd;"/>
+			<text x="263.32810747711426" y="268" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,536) scale(1,-1)">0.148</text>
+			<rect x="624.0941970821312" y="266" width="107.90580291786875" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="790.931" y="268" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,536) scale(1,-1)">-9.98</text>
+			<text x="22" y="236" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,472) scale(1,-1)">低成本／宽库存</text>
+			<rect x="205" y="234" width="38.5574732546101" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,48%,46%); fill-rule: evenodd;"/>
+			<text x="248.5574732546101" y="236" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,472) scale(1,-1)">0.107</text>
+			<rect x="653.733106076457" y="234" width="78.26689392354297" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="790.931" y="236" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,472) scale(1,-1)">-7.24</text>
+			<text x="22" y="204" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,408) scale(1,-1)">高成本／紧库存</text>
+			<rect x="205" y="202" width="90.58698257933816" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,48%,46%); fill-rule: evenodd;"/>
+			<text x="300.58698257933816" y="204" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,408) scale(1,-1)">0.252</text>
+			<rect x="573.8181818181818" y="202" width="158.18181818181824" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="784.815" y="204" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,408) scale(1,-1)">-14.62</text>
+			<text x="22" y="172" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,344) scale(1,-1)">零增益世界</text>
+			<text x="205" y="172" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,344) scale(1,-1)">无正增量</text>
+			<rect x="624.4322029054717" y="170" width="107.56779709452826" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="790.931" y="172" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,344) scale(1,-1)">-9.94</text>
+			<text x="22" y="140" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,280) scale(1,-1)">匹配反向／扰民</text>
+			<text x="205" y="140" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,280) scale(1,-1)">无正增量</text>
+			<rect x="624.0941970821312" y="138" width="107.90580291786875" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="790.931" y="140" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,280) scale(1,-1)">-9.98</text>
+			<text x="22" y="108" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">高套利压力</text>
+			<rect x="205" y="106" width="53.7452084942006" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,48%,46%); fill-rule: evenodd;"/>
+			<text x="263.7452084942006" y="108" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">0.149</text>
+			<rect x="623.2727337640147" y="106" width="108.72726623598533" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="784.815" y="108" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">-10.05</text>
+			<text x="22" y="76" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,152) scale(1,-1)">峰时供给骤降</text>
+			<rect x="205" y="74" width="140.0496517362933" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,48%,46%); fill-rule: evenodd;"/>
+			<text x="350.0496517362933" y="76" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,152) scale(1,-1)">0.389</text>
+			<rect x="634.1506071614574" y="74" width="97.8493928385426" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="790.931" y="76" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,152) scale(1,-1)">-9.05</text>
+			<path d="M 349,58 L 349,286 Z" style="stroke: rgb(38%,41%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="321.1535" y="36" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,72) scale(1,-1)">预算线 ¥0.40</text>
+		</g>
+	</g>
+</svg>

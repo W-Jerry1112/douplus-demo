@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="840" height="385" preserveAspectRatio="xMinYMin meet" viewBox="0 0 840 385" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="840" height="385"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-385)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="840" height="385" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="22" y="352" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 20px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,704) scale(1,-1)">纯额度减探索权 · 目标达成率差</text>
+			<text x="22" y="326" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,652) scale(1,-1)">点为 120 次重复的均值，横线为重复试验的 2.5%–97.5% 分位。单位为百分点。</text>
+			<path d="M 221.5,52 L 221.5,309 Z" style="stroke: rgb(38%,41%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 4;"/>
+			<text x="216.6105" y="31" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,62) scale(1,-1)">-5</text>
+			<path d="M 439,52 L 439,309 Z" style="stroke: rgb(87%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="435.942" y="31" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,62) scale(1,-1)">0</text>
+			<path d="M 656.5,52 L 656.5,309 Z" style="stroke: rgb(38%,41%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 4;"/>
+			<text x="650.23" y="31" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,62) scale(1,-1)">+5</text>
+			<text x="22" y="282" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,564) scale(1,-1)">基准</text>
+			<path d="M 432.803198,286 L 445.092651,286 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="438.94648764964575" cy="286" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="282" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,564) scale(1,-1)">-0.001</text>
+			<text x="22" y="247" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,494) scale(1,-1)">低成本／宽库存</text>
+			<path d="M 432.803198,251 L 445.092651,251 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="438.94648764964575" cy="251" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="247" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,494) scale(1,-1)">-0.001</text>
+			<text x="22" y="212" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,424) scale(1,-1)">高成本／紧库存</text>
+			<path d="M 368.477924,216 L 494.229195,216 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="437.45825166565174" cy="216" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="212" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,424) scale(1,-1)">-0.035</text>
+			<text x="22" y="177" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,354) scale(1,-1)">零增益世界</text>
+			<path d="M 209.604247,181 L 624.684271,181 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="436.0929397223159" cy="181" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="177" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,354) scale(1,-1)">-0.067</text>
+			<text x="22" y="142" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,284) scale(1,-1)">匹配反向／扰民</text>
+			<path d="M 291.323367,146 L 557.1907,146 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="426.1828725555624" cy="146" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="142" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,284) scale(1,-1)">-0.295</text>
+			<text x="22" y="107" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,214) scale(1,-1)">高套利压力</text>
+			<path d="M 432.803198,111 L 445.092651,111 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="438.94648764964575" cy="111" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="778.98" y="107" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,214) scale(1,-1)">-0.001</text>
+			<text x="22" y="72" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,144) scale(1,-1)">峰时供给骤降</text>
+			<path d="M 275.765894,76 L 628.639477,76 Z" style="stroke: rgb(9%,48%,46%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="442.59737234481287" cy="76" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,21%,34%); fill-rule: evenodd;"/>
+			<text x="775.968" y="72" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 12px;fill: rgb(13%,14%,20%); stroke:none;" transform="translate(0,144) scale(1,-1)">+0.083</text>
+			<text x="739.694" y="30" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 11px;fill: rgb(38%,41%,47%); stroke:none;" transform="translate(0,60) scale(1,-1)">扩量要求下界 &gt; +5</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg data-results-sha256="055690f1c116855a9f5c4df07803c0bbad85165ea773c676fa8460b555482889" width="600" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 600 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="600" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="600" height="270" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 15,192 L 585,192 Z" style="stroke: rgb(84%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="247" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(45%,46%,52%); stroke:none;" transform="translate(0,494) scale(1,-1)">基准丙组 · 元 / 入组作者</text>
+			<rect x="26" y="192" width="54" height="29.609800781249987" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,45%,41%); fill-rule: evenodd;"/>
+			<path d="M 80,221.609801 L 122,221.609801 Z" style="stroke: rgb(45%,46%,52%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="32.941" y="231.60980078125" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,463) scale(1,-1)">+1.974</text>
+			<text x="31.692" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">作者现金</text>
+			<rect x="122" y="220.72150675781256" width="54" height="0.8882940234374246" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<path d="M 176,220.721507 L 218,220.721507 Z" style="stroke: rgb(45%,46%,52%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="130.5725" y="231.60980078125" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,463) scale(1,-1)">-0.059</text>
+			<text x="127.69200000000001" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">支付费用</text>
+			<rect x="218" y="194.6244105664063" width="54" height="26.09709619140625" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<path d="M 272,194.624411 L 314,194.624411 Z" style="stroke: rgb(45%,46%,52%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="226.5725" y="230.72150675781256" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,461) scale(1,-1)">-1.740</text>
+			<text x="234.346" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">履约</text>
+			<rect x="314" y="193.75593400390633" width="54" height="0.8684765624999784" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<path d="M 368,193.755934 L 410,193.755934 Z" style="stroke: rgb(45%,46%,52%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="322.5725" y="204.6244105664063" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,409) scale(1,-1)">-0.058</text>
+			<text x="330.346" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">复核</text>
+			<rect x="410" y="60.25328196289061" width="54" height="133.50265204101572" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,25%,31%); fill-rule: evenodd;"/>
+			<path d="M 464,60.253282 L 506,60.253282 Z" style="stroke: rgb(45%,46%,52%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 3;"/>
+			<text x="418.5725" y="203.75593400390633" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,407) scale(1,-1)">-8.900</text>
+			<text x="415.692" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">库存挤出</text>
+			<rect x="506" y="60.25328196289064" width="54" height="131.74671803710936" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,14%,20%); fill-rule: evenodd;"/>
+			<text x="514.5725" y="202" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 13px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,404) scale(1,-1)">-8.783</text>
+			<text x="517.019" y="13" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif; font-size: 14px;fill: rgb(14%,14%,20%); stroke:none;" transform="translate(0,26) scale(1,-1)">净贡献</text>
+		</g>
+	</g>
+</svg>
